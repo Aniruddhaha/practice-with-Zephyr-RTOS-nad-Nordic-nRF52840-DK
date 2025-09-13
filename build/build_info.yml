@@ -1,0 +1,5 @@
+west:
+  command: C:\Python313\Scripts\west build -b nrf52840dk/nrf52840 special_test_app
+    --pristine
+  topdir: C:\zephyrproject
+  version: 1.4.0
